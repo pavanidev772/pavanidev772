@@ -9,6 +9,7 @@ I'm an Information Technology graduate interested in full-stack development, Saa
 ## 🚀 Featured Projects
 
 ### 1. Incident Intelligence Platform
+
 A full-stack incident management and analytics application.
 
 - React, Vite, Python, FastAPI and PostgreSQL
@@ -19,6 +20,7 @@ A full-stack incident management and analytics application.
 [GitHub Repository](https://github.com/pavanidev772/incident-intelligence-platform) · [Live Demo](https://incident-intelligence-platform-1.onrender.com)
 
 ### 2. Issue Reporter
+
 A location-based issue reporting and management dashboard.
 
 - HTML, CSS and JavaScript
@@ -29,6 +31,7 @@ A location-based issue reporting and management dashboard.
 [GitHub Repository](https://github.com/pavanidev772/issue-reporter) · [Live Demo](https://pavanidev772.github.io/issue-reporter/)
 
 ### 3. Neon Developer Toolkit
+
 An interactive toolkit for learning Neon PostgreSQL and SQL fundamentals.
 
 - React, Vite and JavaScript
