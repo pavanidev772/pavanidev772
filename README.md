@@ -1,59 +1,62 @@
 # Hi, I'm Pavani Meda 👋
 
-### Full-Stack Developer | AI Application Developer
+### Full-Stack Developer | React | Python | FastAPI | PostgreSQL
 
-I build practical software applications that solve real-world problems.
+I build practical, user-focused software applications, interactive dashboards, and web platforms.
 
-I'm an Information Technology graduate interested in full-stack engineering, AI-powered applications, SaaS platforms, and business software.
+I'm an Information Technology graduate interested in full-stack development, SaaS products, AI-powered applications, and business software.
 
 ## 🚀 Featured Projects
 
-### Incident Intelligence Platform
-Incident management and analytics application.
+### 1. Incident Intelligence Platform
+A full-stack incident management and analytics application.
 
 - React, Vite, Python, FastAPI and PostgreSQL
-- Authentication, incident tracking and analytics
+- User authentication and incident tracking
+- Incident lifecycle management
+- Analytics dashboard
 
-[GitHub Repository](https://github.com/pavanidev772/incident-intelligence-platform)
+[GitHub Repository](https://github.com/pavanidev772/incident-intelligence-platform) · [Live Demo](https://incident-intelligence-platform-1.onrender.com)
 
-### Issue Reporter
-Location-based issue reporting and management dashboard.
+### 2. Issue Reporter
+A location-based issue reporting and management dashboard.
 
-- HTML, CSS, JavaScript
-- Leaflet, OpenStreetMap and LocalStorage
+- HTML, CSS and JavaScript
+- Interactive maps using Leaflet and OpenStreetMap
+- Issue priorities and status tracking
+- LocalStorage-based persistence
 
-[GitHub Repository](https://github.com/pavanidev772/issue-reporter) | [Live Demo](https://pavanidev772.github.io/issue-reporter/)
+[GitHub Repository](https://github.com/pavanidev772/issue-reporter) · [Live Demo](https://pavanidev772.github.io/issue-reporter/)
 
-### Neon Developer Toolkit
-Developer toolkit with an interactive SQL Playground simulation.
+### 3. Neon Developer Toolkit
+An interactive toolkit for learning Neon PostgreSQL and SQL fundamentals.
 
 - React, Vite and JavaScript
-- SQL learning and database guidance
+- SQL learning playground simulation
+- Database setup guidance
+- Developer-focused resources
 
 [GitHub Repository](https://github.com/pavanidev772/neon-developer-toolkit)
 
-### Business Website
-Professional business website project.
+## 🛠️ Technical Skills
 
-[GitHub Repository](https://github.com/pavanidev772/business-website)
-
-## 🛠️ Tech Stack
-
-- **Frontend:** HTML, CSS, JavaScript, React
-- **Backend:** Python, FastAPI
+- **Frontend:** HTML, CSS, JavaScript, React, Vite
+- **Backend:** Python, FastAPI, REST APIs
 - **Database:** PostgreSQL, SQL
 - **Tools:** Git, GitHub, VS Code
+- **Interests:** SaaS, AI applications, full-stack engineering
 
-## 💼 Open to Opportunities
+## 💼 What I'm Interested In
 
-- Remote software development
-- Paid development projects
-- Full-stack applications
-- AI and SaaS product collaborations
+- Full-stack application development
+- Business management software
+- SaaS platforms and dashboards
+- AI-powered software applications
+- Collaborative software projects
 
 ## 📬 Contact
 
-- Email: pavanimeda2004@gmail.com
 - GitHub: [@pavanidev772](https://github.com/pavanidev772)
+- Email: pavanimeda2004@gmail.com
 
-Have a software idea or development opportunity? Let's connect!
+Have a software idea? Let's build something useful.
