@@ -18,7 +18,6 @@ A full-stack incident management and analytics application.
 - Analytics dashboard
 
 [GitHub Repository](https://github.com/pavanidev772/incident-intelligence-platform) · [Live Demo](https://incident-intelligence-platform-1.onrender.com)
-
 ### 2. Issue Reporter
 
 A location-based issue reporting and management dashboard.
